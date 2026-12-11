@@ -21,6 +21,7 @@ import numpy as np
 # added by Luke
 # https://trfastenings.com/products/knowledgebase/tables-standards-terminology/Tapping-Sizes-and-Clearance-Holes
 holes = {1: 1.2,
+         1.1: 1.3,
          1.2: 1.4,
          1.4: 1.6,
          1.6: 1.8,
